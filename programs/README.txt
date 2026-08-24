@@ -1,0 +1,1 @@
+All assembly codes are stored in Assemblies folder and Coe files in COE folder, following our ISA we can generate coe file from assembly file by running ass_to_coe.py
