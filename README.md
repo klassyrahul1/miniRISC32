@@ -2,7 +2,7 @@
 
 A 32-bit multi-cycle RISC processor designed from scratch in Verilog. Custom ISA, structural
 ALU, hardwired FSM control unit, and BRAM-based memory — synthesized and tested on a Xilinx
-Artix-7 FPGA (Nexys A7) at 100 MHz.
+Artix-7 FPGA (Nexys A7) at 100 MHz. 
 
 Built as part of the Computer Organization and Architecture Laboratory course at IIT Kharagpur
 (Autumn 2025).
